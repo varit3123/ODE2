@@ -1,0 +1,29 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, sans-serif; color: #222; background: #f8fafc; }
+a { color: #0b63ce; text-decoration: none; }
+.header { background: #fff; border-top: 6px solid #0b63ce; border-bottom: 1px solid #d8e0ea; padding: 16px 34px; display: flex; justify-content: space-between; align-items: center; gap: 16px; }
+.logo { color: #111827; font-size: 23px; font-weight: 700; }
+.nav { display: flex; gap: 10px; flex-wrap: wrap; }
+.nav a { padding: 8px 0; border-bottom: 2px solid transparent; }
+.nav .active, .nav a:hover { border-color: #0b63ce; }
+.container { max-width: 1040px; margin: 26px auto; padding: 0 18px; }
+.panel { background: #fff; border: 1px solid #dbe3ee; padding: 22px; margin-bottom: 18px; }
+.card { background: #fff; border: 1px solid #dbe3ee; border-top: 4px solid #0b63ce; padding: 18px; margin-bottom: 14px; }
+h1, h2, h3 { margin: 0 0 12px; }
+.muted { color: #667085; }
+.note { background: #eef6ff; padding: 12px; margin: 12px 0; }
+form { display: grid; gap: 13px; }
+.tools { grid-template-columns: repeat(4, minmax(150px, 1fr)); align-items: end; }
+label { display: grid; gap: 6px; font-weight: 700; }
+input, select, textarea { width: 100%; padding: 10px; border: 1px solid #b9c3cf; border-radius: 2px; font: inherit; }
+textarea { min-height: 90px; }
+button, .btn { width: fit-content; border: 0; padding: 10px 16px; background: #0b63ce; color: #fff; font-weight: 700; cursor: pointer; }
+.secondary { background: #475467; }
+.error, .field-error { color: #b00020; font-size: 14px; }
+.message { background: #e8f5e9; border: 1px solid #b7dfbd; padding: 10px 14px; }
+.status { display: inline-block; padding: 4px 8px; background: #eef6ff; color: #0b63ce; }
+.pagination { display: flex; gap: 8px; margin-top: 16px; }
+.pagination a { padding: 8px 12px; border: 1px solid #b9c3cf; background: #fff; }
+.pagination .active { background: #0b63ce; color: #fff; }
+.actions { display: flex; justify-content: space-between; gap: 14px; align-items: center; }
+@media (max-width: 860px) { .header, .actions { flex-direction: column; align-items: flex-start; } .tools { grid-template-columns: 1fr; } button, .btn { width: 100%; text-align: center; } }

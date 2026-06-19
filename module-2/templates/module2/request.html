@@ -1,0 +1,8 @@
+{% load static %}
+<!doctype html>
+<html lang="ru">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Водить.РФ | Выбор курса</title><link rel="stylesheet" href="{% static 'module2/styles.css' %}"></head>
+<body>
+<header class="header"><a class="logo" href="{% url 'module2:cabinet' %}">Водить.РФ</a><nav class="nav"><a href="{% url 'module2:cabinet' %}">Кабинет</a><a class="active" href="{% url 'module2:request' %}">Курс</a><a href="{% url 'module2:logout' %}">Выход</a></nav></header>
+<main class="container"><section class="panel"><h1>Выбор учебного курса</h1><p class="muted">Укажите транспорт, дату старта и удобный способ оплаты.</p><form method="post" novalidate>{% csrf_token %}<label>Транспорт {{ form.transport }} <span class="field-error">{{ form.transport.errors|striptags }}</span></label><label>Дата начала {{ form.start_date }} <span class="field-error">{{ form.start_date.errors|striptags }}</span></label><label>Оплата {{ form.payment_method }} <span class="field-error">{{ form.payment_method.errors|striptags }}</span></label><label>Комментарий {{ form.comment }}</label><p class="error">{{ form.non_field_errors|striptags }}</p><button type="submit">Отправить на проверку</button></form></section></main>
+</body></html>
